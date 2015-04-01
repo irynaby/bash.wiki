@@ -1,4 +1,4 @@
-**Creating an Alias**
+##**Creating an Alias**
 1. Edit the bash profile, by typing:
 `vim .bash_profile`
 2. Then type `i` to insert.
